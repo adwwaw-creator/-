@@ -1,0 +1,6 @@
+{
+  "name": "Smart Arabic News Aggregator",
+  "description": "مجمع أخبار ذكي يعرض آخر مستجدات العلوم، التكنولوجيا، وأخبار المغرب ومجموعة OCP، معزز بذكاء اصطناعي للتلخيص والترجمة التلقائية إلى العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
